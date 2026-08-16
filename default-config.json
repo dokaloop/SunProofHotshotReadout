@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ow-mods/owml/master/schemas/config_schema.json",
+  "enabled": true,
+  "settings": {
+    "bloom_enabled": {
+      "type": "toggle",
+      "value": true,
+      "title": "Enable Bloom",
+      "tooltip": "Toggle the game's bloom (glow) post-processing. Applies to the currently active camera."
+    },
+
+    "distance_threshold": {
+      "type": "number",
+      "value": 4550,
+      "title": "Range Threshold (m)",
+      "tooltip": "Close/Far split. Matches the distance shown in the HUD."
+    },
+
+    "sep_inside": {
+      "type": "label",
+      "title": "Close Range (within threshold)"
+    },
+    "inside_approaching_color": {
+      "type": "text",
+      "value": "#FFFFFF",
+      "title": "Close Range – Approaching Color",
+      "tooltip": "Positive velocity (approaching). Hex e.g. #FFFFFF. Leave empty for game default."
+    },
+    "inside_approaching_outline": {
+      "type": "toggle",
+      "value": false,
+      "title": "Close Range – Approaching Outline"
+    },
+    "inside_departing_color": {
+      "type": "text",
+      "value": "#FF9EAF",
+      "title": "Close Range – Departing Color",
+      "tooltip": "Negative velocity (departing). Hex e.g. #FF9EAF. Leave empty for game default."
+    },
+    "inside_departing_outline": {
+      "type": "toggle",
+      "value": true,
+      "title": "Close Range – Departing Outline"
+    },
+
+    "sep_outside": {
+      "type": "label",
+      "title": "Far Range (beyond threshold)"
+    },
+    "outside_approaching_color": {
+      "type": "text",
+      "value": "#FFFFFF",
+      "title": "Far Range – Approaching Color",
+      "tooltip": "Positive velocity (approaching). Hex e.g. #FFFFFF. Leave empty for game default."
+    },
+    "outside_approaching_outline": {
+      "type": "toggle",
+      "value": false,
+      "title": "Far Range – Approaching Outline"
+    },
+    "outside_departing_color": {
+      "type": "text",
+      "value": "",
+      "title": "Far Range – Departing Color",
+      "tooltip": "Negative velocity (departing). Leave empty for game default."
+    },
+    "outside_departing_outline": {
+      "type": "toggle",
+      "value": false,
+      "title": "Far Range – Departing Outline"
+    }
+  }
+}

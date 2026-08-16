@@ -1,0 +1,21 @@
+{
+  "UIDictionary": {
+    "Enable Bloom": "开启bloom",
+    "Toggle the game's bloom (glow) post-processing. Applies to the currently active camera.": "开关游戏的bloom后期效果，对当前视角相机生效。",
+
+    "Range Threshold (m)": "距离分界（米）",
+    "Close Range – Approaching Color": "近距离 正速度颜色",
+    "Close Range – Approaching Outline": "近距离 正速度描边",
+    "Close Range – Departing Color": "近距离 负速度颜色",
+    "Close Range – Departing Outline": "近距离 负速度描边",
+    "Far Range – Approaching Color": "远距离 正速度颜色",
+    "Far Range – Approaching Outline": "远距离 正速度描边",
+    "Far Range – Departing Color": "远距离 负速度颜色",
+    "Far Range – Departing Outline": "远距离 负速度描边",
+
+    "Close/Far split. Matches the distance shown in the HUD.": "近距/远距的分界，与 HUD 显示的距离一致。",
+    "Positive velocity (approaching). Hex e.g. #FFFFFF. Leave empty for game default.": "正速度（接近目标）。填 hex 如 #FFFFFF；留空则用游戏默认色。",
+    "Negative velocity (departing). Hex e.g. #FF9EAF. Leave empty for game default.": "负速度（远离目标）。填 hex 如 #FF9EAF；留空则用游戏默认色。",
+    "Negative velocity (departing). Leave empty for game default.": "负速度（远离目标）。留空则用游戏默认色。"
+  }
+}
