@@ -57,9 +57,11 @@ This is where the mod's two design decisions come from:
 -----
 # Sun-Proof Hotshot Readout
 
+![alt text](images/20260814.jpg)
+
 为了解决在做《星际拓荒》成就“飞行高手”时，靠近太阳的“距离/速度”读数在太阳橙色背景下看不清的问题，制作了该 mod。
 
-mod 已内置一套默认配色，见最上方预览图的 after。
+mod 已内置一套默认配色，见上方预览图的 after。
 
 ## 功能
 
